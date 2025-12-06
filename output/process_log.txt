@@ -1,0 +1,42 @@
+2025-12-02 17:10:08 | INFO | Logger aktiv: schreibt in Konsole und Datei (process_log.txt)
+2025-12-02 17:10:08 | INFO | ETL start | 2022-01-01..2024-12-31 | media=['handelsblatt', 'spiegel', 'tagesschau'] | dry_run=False
+2025-12-02 17:10:19 | INFO | Month 2022-01 | files=1488 | inserted=124
+2025-12-02 17:10:30 | INFO | Month 2022-02 | files=1344 | inserted=112
+2025-12-02 17:10:42 | INFO | Month 2022-03 | files=1488 | inserted=124
+2025-12-02 17:10:53 | INFO | Month 2022-04 | files=1549 | inserted=120
+2025-12-02 17:11:04 | INFO | Month 2022-05 | files=1828 | inserted=124
+2025-12-02 17:11:20 | INFO | Month 2022-06 | files=1770 | inserted=120
+2025-12-02 17:11:39 | INFO | Month 2022-07 | files=1829 | inserted=124
+2025-12-02 17:11:57 | INFO | Month 2022-08 | files=1829 | inserted=124
+2025-12-02 17:12:09 | INFO | Month 2022-09 | files=1770 | inserted=120
+2025-12-02 17:12:21 | INFO | Month 2022-10 | files=1829 | inserted=124
+2025-12-02 17:12:33 | INFO | Month 2022-11 | files=1770 | inserted=120
+2025-12-02 17:12:45 | INFO | Month 2022-12 | files=1827 | inserted=124
+2025-12-02 17:12:59 | INFO | Month 2023-01 | files=1829 | inserted=124
+2025-12-02 17:13:12 | INFO | Month 2023-02 | files=1596 | inserted=108
+2025-12-02 17:13:27 | INFO | Month 2023-03 | files=1829 | inserted=124
+2025-12-02 17:13:42 | INFO | Month 2023-04 | files=1759 | inserted=120
+2025-12-02 17:13:57 | INFO | Month 2023-05 | files=1823 | inserted=124
+2025-12-02 17:14:09 | INFO | Month 2023-06 | files=1770 | inserted=120
+2025-12-02 17:14:23 | INFO | Month 2023-07 | files=1829 | inserted=124
+2025-12-02 17:14:36 | INFO | Month 2023-08 | files=1829 | inserted=123
+2025-12-02 17:14:50 | INFO | Month 2023-09 | files=1769 | inserted=108
+2025-12-02 17:15:05 | INFO | Month 2023-10 | files=1829 | inserted=92
+2025-12-02 17:15:19 | INFO | Month 2023-11 | files=1770 | inserted=90
+2025-12-02 17:15:34 | INFO | Month 2023-12 | files=1829 | inserted=93
+2025-12-02 17:15:47 | INFO | Month 2024-01 | files=1828 | inserted=93
+2025-12-02 17:15:59 | INFO | Month 2024-02 | files=1711 | inserted=87
+2025-12-02 17:16:11 | INFO | Month 2024-03 | files=1829 | inserted=93
+2025-12-02 17:16:26 | INFO | Month 2024-04 | files=1768 | inserted=90
+2025-12-02 17:16:49 | INFO | Month 2024-05 | files=1823 | inserted=93
+2025-12-02 17:17:08 | INFO | Month 2024-06 | files=1770 | inserted=90
+2025-12-02 17:17:23 | INFO | Month 2024-07 | files=1829 | inserted=93
+2025-12-02 17:17:36 | INFO | Month 2024-08 | files=1829 | inserted=93
+2025-12-02 17:17:50 | INFO | Month 2024-09 | files=1770 | inserted=90
+2025-12-02 17:18:06 | INFO | Month 2024-10 | files=1829 | inserted=93
+2025-12-02 17:18:20 | INFO | Month 2024-11 | files=1770 | inserted=90
+2025-12-02 17:18:35 | INFO | Month 2024-12 | files=1815 | inserted=93
+2025-12-02 17:18:35 | INFO | FTS index built/synced.
+2025-12-02 17:18:40 | INFO | Transformation abgeschlossen: C:\Users\anjar\Downloads\ADS3\output\cleaned_articles.xlsx | Zeilen=3908
+2025-12-02 17:18:40 | INFO | Quelle: cleaned_articles.xlsx  -> Tabelle: articles_cleaned
+2025-12-02 17:18:42 | INFO | Load ok | table=articles_cleaned | rows=3908 | src=cleaned_articles.xlsx | db=C:\Users\anjar\Downloads\ADS3\output\articles.db
